@@ -1,4 +1,4 @@
-namespace Calendar.D01;
+namespace AdventOfCode2026.Calendar.D01;
 
 public sealed class Part2 : Part
 {

@@ -1,6 +1,6 @@
 using System.Diagnostics;
 using System.Globalization;
-using Calendar;
+using AdventOfCode2026;
 
 const string usage = "Usage: dotnet run -- [--day 1-25] [--part 1|2] [--input sample|personal|both]";
 
@@ -112,7 +112,7 @@ static Dictionary<(int Day, int Part), Type> DiscoverParts()
     {
         for (var part = 1; part <= 2; part++)
         {
-            var type = assembly.GetType($"Calendar.D{day:00}.Part{part}");
+            var type = assembly.GetType($"AdventOfCode2026.Calendar.D{day:00}.Part{part}");
             if (type is { IsAbstract: false } && typeof(Part).IsAssignableFrom(type))
                 parts.Add((day, part), type);
         }

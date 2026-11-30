@@ -1,4 +1,4 @@
-namespace Calendar;
+namespace AdventOfCode2026;
 
 public abstract class Part
 {

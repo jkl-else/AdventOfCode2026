@@ -17,7 +17,7 @@ New-Item -ItemType Directory -Path $dayPath | Out-Null
 foreach ($partNumber in 1, 2) {
     $partName = "Part$partNumber"
     $source = @"
-namespace Calendar.$dayName;
+namespace AdventOfCode2026.Calendar.$dayName;
 
 public sealed class $partName : Part
 {
