@@ -21,8 +21,10 @@ namespace AdventOfCode2026.Calendar.$dayName;
 
 public sealed class $partName : Part
 {
-    public override Task<object> GetResultAsync(string inputPath) =>
+    public override async Task<object> GetResultAsync(string inputPath)
+    {
         throw new NotImplementedException();
+    }
 }
 "@
     [IO.File]::WriteAllText((Join-Path $dayPath "$partName.cs"), $source + [Environment]::NewLine)
